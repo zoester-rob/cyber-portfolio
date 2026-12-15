@@ -14,4 +14,4 @@ I have past experience as a data controller and FOI manager in the NHS; head of 
 
 ## [Labs](/labs/READme.md)
 
-## [Certifications] (/certifications/README.md)
+## [Certifications](https://github.com/zoester-rob/cyber-portfolio/tree/main/certifications)
