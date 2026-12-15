@@ -10,6 +10,8 @@ The risks were around staff overload leading to burnout and productivity issues;
 ## Approach
 I started by researching widely on the use and risks of AI - leading to a list of 11 resources covering subjects from the cost of datacentres to bias in AI. I then quizzed the organisations users and asked them to outline how they use AI and what risks they perceived about it. I drafted the policy and collaborated with company leadership to refine it and to ensure it was aligned with values and business objectives.
 
+In addition to the policy, I transitioned the entire team from GPT to Claude, providing an onboarding guide and pro tips to elevate their work. I was responsible for the organisational set-up of Claude including the company preferences, rules, connectors and design system. I've built many skills for the team based on business objectives.
+
 ## Frameworks
 UK GDPR was referenced in relation to the section on privacy.
 
