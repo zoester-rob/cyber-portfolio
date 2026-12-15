@@ -1,4 +1,2 @@
 # Labs completed
-*Updated: date*
-
-## Lab one
+*Updated: none*
