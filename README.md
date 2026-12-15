@@ -12,3 +12,6 @@ I have past experience as a data controller and FOI manager in the NHS; head of 
 - [AI Rollout & Policy](https://github.com/zoester-rob/cyber-portfolio/blob/main/case-studies/AI-rollout-policy.md)
 - [Outage & Cyber Incident System](https://github.com/zoester-rob/cyber-portfolio/blob/main/case-studies/incident-policy.md)
 
+## [Labs](/labs/READme.md)
+
+## [Certifications] (/certifications/README.md)
