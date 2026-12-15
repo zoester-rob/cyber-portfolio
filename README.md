@@ -7,3 +7,6 @@ I am a highly organised strategic thinker with a strong belief in the importance
 I am particularly interested in the development of AI-related threats and solutions; as this technology begins to outpace human understanding, it will be vital to any organisation to have expertise to both work *with* AI and protect *from* AI.
 
 I have past experience as a data controller and FOI manager in the NHS; head of technology and governance for a recruitment agency which included the rollout and corporate adoption of Claude Teams, writing the AI policy for the company and creating a secure back-up and incident reporting system including staff training.
+
+## Case studies
+[AI Rollout & Policy](case-studies/ai-policy-rollout/README.md)
