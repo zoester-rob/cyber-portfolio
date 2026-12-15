@@ -5,6 +5,8 @@
 
 ### Cloud Back-up, Incident Policy and Reporting System
 
-### Recovery of Hacked Wordpress Site
+### Recovery and Protection of Hacked Wordpress Site
 
+### Technical Audit of Magazine Website
 
+### Technical Audit of Insurance Website
