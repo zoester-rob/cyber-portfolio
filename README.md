@@ -8,13 +8,13 @@ I am particularly interested in the development of AI-related threats and soluti
 
 I have past experience as a data controller and FOI manager in the NHS; head of technology and governance for a recruitment agency which included the rollout and corporate adoption of Claude Teams, writing the AI policy for the company and creating a secure back-up and incident reporting system including staff training.
 
-### Contact me and learn more
+### [Certifications](certifications/)
+
+### [Case studies](case-studies/)
+
+### [Labs](labs/)
+
+## Contact me and learn more
 [Email me: zoe@caxtoncomms.co.uk](mailto:zoe@caxtoncomms.co.uk)
 
 [View my services](https://www.caxtonwebsites.com/cyber-services)
-
-## [Case studies](case-studies/)
-
-## [Labs](labs/)
-
-## [Certifications](certifications/)
