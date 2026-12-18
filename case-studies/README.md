@@ -3,7 +3,7 @@
 
 ### AI Rollout and Policy
 
-### Cloud Back-up, Incident Policy and Reporting System
+### [Cloud Back-up, Incident Policy and Reporting System](/outage-incident-policy.md)
 
 ### Recovery and Protection of Hacked Wordpress Site
 
