@@ -1,5 +1,5 @@
 # Certifications achieved or in progress
-*Updated: 15 December 2026*
+*Updated: 18 December 2026*
 
 ## BlueDot Impact Future of AI course
 *Completed November 2026*
