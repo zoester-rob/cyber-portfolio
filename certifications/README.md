@@ -6,6 +6,7 @@
 
 ## Google Cybersecurity Certificate
 *In progress, expect to complete mid-2027*
+
 [1: Foundations of Cybersecurity](https://coursera.org/share/f20426d79b5429f6c126311dc2806c58)
 
 ## CompTIA Security+
