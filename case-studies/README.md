@@ -6,7 +6,10 @@
 ### [Cloud Back-up, Incident Policy and Reporting System](https://github.com/zoester-rob/cyber-portfolio/blob/main/case-studies/outage-incident-policy.md)
 
 ### Recovery and Protection of Hacked Wordpress Site
+*Coming soon*
 
 ### Technical Audit of Magazine Website
+*Coming soon*
 
 ### Technical Audit of Insurance Website
+*Coming soon*
