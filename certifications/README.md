@@ -3,6 +3,7 @@
 
 ## BlueDot Impact Future of AI course
 *Completed November 2026*
+
 [Certification](https://bluedot.org/certification?id=rec2GNXpWUh7m4zLY)
 
 ## Google Cybersecurity Certificate
