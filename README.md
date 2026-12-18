@@ -13,7 +13,7 @@ I have past experience as a data controller and FOI manager in the NHS; head of 
 
 [View my services](https://www.caxtonwebsites.com/cyber-services)
 
-## [Case studies](https://github.com/zoester-rob/cyber-portfolio/tree/main/case-studies)
+## [Case studies](case-studies/README.md)
 
 ## [Labs](https://github.com/zoester-rob/cyber-portfolio/tree/main/labs)
 
