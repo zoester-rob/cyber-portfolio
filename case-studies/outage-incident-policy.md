@@ -29,9 +29,7 @@ The directors approved the policy and training with no changes and all staff com
 During the creation of the back-up, I mistakenly provided a secret key to Claude which I then immediately rotated. This is reflected in the final policy.
 
 ## Artifacts
-*To follow*
 
-[AI Policy]
 [Incident flow-chart]
 [Slack screenshots]
 [Quiz screenshots]
