@@ -1,7 +1,7 @@
 # Case Studies
 *Updated: 21 December 2026*
 
-### [AI Rollout and Policy](https://github.com/zoester-rob/cyber-portfolio/blob/c2ac3e9581675ba9fb59fb10b6ee9ed0af616278/case-studies/ai-policy)
+### [AI Rollout and Policy](https://zoester-rob.github.io/cyber-portfolio/case-studies/ai-policy)
 
 ### [Cloud Back-up, Incident Policy and Reporting System](https://zoester-rob.github.io/cyber-portfolio/case-studies/outage-incident-policy)
 
