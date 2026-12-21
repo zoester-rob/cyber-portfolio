@@ -36,7 +36,4 @@ During the creation of the back-up, I mistakenly provided a secret key to Claude
 When setting up the Google Cloud backup, I neglected to use the naming convention that Claude had specified in the code which caused the first run to fail. I diagnosed the issue and corrected.
 
 ## Artifacts
-
-[Incident flow-chart]
-[Slack screenshots]
-[Quiz screenshots]
+[Slack screenshots](https://docs.google.com/document/d/1yx1RRuisyblzfKt0owPw13WrKlK4z0L1tvK7pxWvwI8/edit?usp=sharing)
