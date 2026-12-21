@@ -22,4 +22,4 @@ The AI policy was adopted by the organisation along with onboarding support and 
 I would like to have involved the users more in the development of the policy.
 
 ## Artifacts
-[Sample AI Policy](https://docs.google.com/document/d/18p9d6JnhQbq5PGu1SJqnbrRriCl_UbmhZtnoj7MhRfI/edit?usp=sharing)
+[AI Policy, anonymised](https://docs.google.com/document/d/18p9d6JnhQbq5PGu1SJqnbrRriCl_UbmhZtnoj7MhRfI/edit?usp=sharing)
