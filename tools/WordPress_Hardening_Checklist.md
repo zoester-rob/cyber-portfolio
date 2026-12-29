@@ -48,3 +48,8 @@ Site: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_     Checked by: \_\_\_\_\_\
 - [ ] Keep an incident timeline and note lessons learned.
 
 AI label: created from a case study owned by [Zoë Robinson](https://www.linkedin.com/in/zoe-robinson-marketing) with assistance from claude.ai
+
+---
+© 2026 Zoë Robinson. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+You're welcome to use, share and adapt this checklist with credit.
+Suggestions are welcome: open an issue or a pull request.
