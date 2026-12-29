@@ -25,7 +25,7 @@ You're in safe hands with Zoë." - [Meg Rye, CEO, Good Maven](https://www.linked
 
 ### [Labs](labs/)
 
-### [Tools] (tools/)
+### [Tools](tools/)
 
 ## Contact me and learn more
 [Email me: zoe@caxtoncomms.co.uk](mailto:zoe@caxtoncomms.co.uk)
