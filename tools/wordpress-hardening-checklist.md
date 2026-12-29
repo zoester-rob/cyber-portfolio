@@ -50,7 +50,6 @@ Site: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_     Checked by: \_\_\_\_\_\
 AI label: created from a case study owned by [Zoë Robinson](https://www.linkedin.com/in/zoe-robinson-marketing) with assistance from claude.ai
 
 ---
-© 2026 Zoë Robinson. 
 [WordPress Hardening Checklist](https://github.com/zoester-rob/cyber-portfolio/blob/8236deef862de0853320b0cbc261e45b83b78995/tools/wordpress-hardening-checklist.md) © 2026 by [Zoë Robinson](https://github.com/zoester-rob) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC" width="16"> <img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY" width="16">
 
 You're welcome to use, share and adapt this checklist with credit.
